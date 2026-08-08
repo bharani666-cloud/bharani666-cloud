@@ -77,7 +77,7 @@ learning projects.
 
 ## 📫 Connect With Me
 
-[LinkedIn](YOUR_LINKEDIN_URL)
+[LinkedIn](https://www.linkedin.com/in/kumaresan-manikandan-995104347?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 [GitHub](https://github.com/bharani666-cloud)
 
 ---
